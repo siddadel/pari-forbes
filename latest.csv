@@ -1,233 +1,232 @@
 rank,finalWorth,finalWorthBillions,personName,city,source,industries,countryOfCitizenship,timestamp,gender,worth_billion_usd,time
-22,85215.683,85.215683,Mukesh Ambani,Mumbai,Diversified,['Diversified'],India,1798799402099,M,85.22,2027-01-01 16:00:02.099
-27,72496.351,72.49635099999999,Gautam Adani,Ahmedabad,"Infrastructure, commodities",['Diversified'],India,1798799402099,M,72.5,2027-01-01 16:00:02.099
-51,39536.834,39.536834000000006,Savitri Jindal & family,Hisar,Steel,['Metals & Mining'],India,1798799402099,F,39.54,2027-01-01 16:00:02.099
-78,32051.655,32.051655,Cyrus Poonawalla,Pune,Vaccines,['Healthcare'],India,1798799402099,M,32.05,2027-01-01 16:00:02.099
-79,31499.19,31.49919,Shiv Nadar,Delhi,Software services,['Technology'],India,1798799402099,M,31.5,2027-01-01 16:00:02.099
-81,30410.249,30.410249,Dilip Shanghvi,Mumbai,Pharmaceuticals,['Healthcare'],India,1798799402099,M,30.41,2027-01-01 16:00:02.099
-85,29570.745,29.570745,Lakshmi Mittal,,Steel,['Metals & Mining'],India,1798799402099,M,29.57,2027-01-01 16:00:02.099
-126,22232.899,22.232899,Kumar Birla,Mumbai,Diversified,['Diversified'],India,1798799402099,M,22.23,2027-01-01 16:00:02.099
-141,19658.225,19.658224999999998,Murali Divi & family,Hyderabad,Pharmaceuticals,['Healthcare'],India,1798799402099,M,19.66,2027-01-01 16:00:02.099
-172,16987.501,16.987501,Uday Kotak,Mumbai,Banking,['Finance & Investments'],India,1798799402099,M,16.99,2027-01-01 16:00:02.099
-188,15973.281,15.973281,Kushal Pal Singh,London,Real estate,['Real Estate'],India,1798799402099,M,15.97,2027-01-01 16:00:02.099
-211,14229.327,14.229327,Sunil Mittal,Delhi,Telecom,['Telecom'],India,1798799402099,M,14.23,2027-01-01 16:00:02.099
-216,13961.717,13.961717,Radhakishan Damani,Mumbai,"Retail, investments",['Fashion & Retail'],India,1798799402099,M,13.96,2027-01-01 16:00:02.099
-225,13550.756,13.550756,Vikram Lal & family,Delhi,Motorcycles,['Automotive'],India,1798799402099,M,13.55,2027-01-01 16:00:02.099
-307,11007.263,11.007263,Pankaj Patel,Ahmedabad,Pharmaceuticals,['Healthcare'],India,1798799402099,M,11.01,2027-01-01 16:00:02.099
-326,10587.779,10.587779000000001,Ravi Jaipuria,Delhi,"Soft drinks, fast food",['Food & Beverage'],India,1798799402099,M,10.59,2027-01-01 16:00:02.099
-382,9308.555,9.308555,Rajan Mittal,Delhi,Telecom,['Telecom'],India,1798799402099,M,9.31,2027-01-01 16:00:02.099
-387,9284.898,9.284898,Rakesh Mittal,Delhi,Telecom,['Telecom'],India,1798799402099,M,9.28,2027-01-01 16:00:02.099
-418,8770.365,8.770365,Rekha Jhunjhunwala,Mumbai,Investments,['Finance & Investments'],India,1798799402099,F,8.77,2027-01-01 16:00:02.099
-436,8500.389,8.500388999999998,Satyanarayan Nuwal,Nagpur,Industrial explosives,['Manufacturing'],India,1798799402099,M,8.5,2027-01-01 16:00:02.099
-439,8462.776,8.462776,Sudhir Mehta,Ahmedabad,"Pharmaceuticals, power",['Healthcare'],India,1798799402099,M,8.46,2027-01-01 16:00:02.099
-440,8462.658,8.462658,Samir Mehta,Ahmedabad,"Pharmaceuticals, power",['Healthcare'],India,1798799402099,M,8.46,2027-01-01 16:00:02.099
-442,8445.8,8.445799999999998,Hasmukh Chudgar & family,Ahmedabad,Pharmaceuticals,['Healthcare'],India,1798799402099,M,8.45,2027-01-01 16:00:02.099
-464,8117.824,8.117823999999999,Azim Premji,Bangalore,Software services,['Technology'],India,1798799402099,M,8.12,2027-01-01 16:00:02.099
-500,7811.27,7.81127,Venu Srinivasan,Chennai,Two-wheelers,['Automotive'],India,1798799402099,M,7.81,2027-01-01 16:00:02.099
-526,7539.657,7.539657,Rahul Bhatia,Delhi,Aviation,['Service'],India,1798799402099,M,7.54,2027-01-01 16:00:02.099
-534,7400.187,7.400187,Mangal Prabhat Lodha,Mumbai,Real estate,['Real Estate'],India,1798799402099,M,7.4,2027-01-01 16:00:02.099
-637,6239.306,6.239306,Falguni Nayar,Mumbai,Retailing,['Fashion & Retail'],India,1798799402099,F,6.24,2027-01-01 16:00:02.099
-664,6000.0,6.0,Renuka Jagtiani,Dubai,Retail,['Fashion & Retail'],India,1798799402099,F,6.0,2027-01-01 16:00:02.099
-665,5980.798,5.980798,Chandru Raheja,Mumbai,Real estate,['Real Estate'],India,1798799402099,M,5.98,2027-01-01 16:00:02.099
-689,5915.858,5.915858,Abhay Firodia,Pune,Automobiles,['Automotive'],India,1798799402100,M,5.92,2027-01-01 16:00:02.100
-697,5869.77,5.869770000000001,M.A. Yusuff Ali,Abu Dhabi,Retail,['Fashion & Retail'],India,1798799402100,M,5.87,2027-01-01 16:00:02.100
-704,5831.958,5.831957999999999,Balkrishan Goenka,Mumbai,Diversified,['Manufacturing'],India,1798799402100,M,5.83,2027-01-01 16:00:02.100
-710,5776.546,5.776546000000001,Kailashchandra Nuwal,Nagpur,Industrial explosives,['Manufacturing'],India,1798799402100,M,5.78,2027-01-01 16:00:02.100
-720,5725.311,5.725311,Rajiv Bajaj,Pune,Diversified,['Diversified'],India,1798799402100,M,5.73,2027-01-01 16:00:02.100
-720,5725.311,5.725311,Sanjiv Bajaj,Pune,Diversified,['Diversified'],India,1798799402100,M,5.73,2027-01-01 16:00:02.100
-760,5518.622,5.518622000000001,Joy Alukkas,Cochin,Jewelry,['Fashion & Retail'],India,1798799402100,M,5.52,2027-01-01 16:00:02.100
-765,5480.427,5.480427,Gopikishan Damani,Mumbai,"Retail, investments",['Fashion & Retail'],India,1798799402100,M,5.48,2027-01-01 16:00:02.100
-766,5474.346,5.474346,Benu Gopal Bangur,Kolkata,Cement,['Manufacturing'],India,1798799402100,M,5.47,2027-01-01 16:00:02.100
-819,5124.326,5.124326,Nirmal Minda,Gurgaon,Auto parts,['Automotive'],India,1798799402100,M,5.12,2027-01-01 16:00:02.100
-820,5120.035,5.120035,Jamshyd Godrej,Mumbai,"Consumer goods, real estate",['Real Estate'],India,1798799402100,M,5.12,2027-01-01 16:00:02.100
-821,5120.03,5.12003,Smita Crishna Godrej,Mumbai,Consumer goods,['Diversified'],India,1798799402100,F,5.12,2027-01-01 16:00:02.100
-836,5054.271,5.054271,B. Partha Saradhi Reddy,Hyderabad,Pharmaceuticals,['Healthcare'],India,1798799402100,M,5.05,2027-01-01 16:00:02.100
-841,5035.796,5.035796,Vikas Oberoi,Mumbai,Real estate,['Real Estate'],India,1798799402100,M,5.04,2027-01-01 16:00:02.100
-873,4859.242,4.859242,Baba Kalyani,Pune,Engineering,['Automotive'],India,1798799402100,M,4.86,2027-01-01 16:00:02.100
-879,4810.03,4.810029999999999,Nithin Kamath,Bangalore,Financial services,['Finance & Investments'],India,1798799402100,M,4.81,2027-01-01 16:00:02.100
-903,4708.943,4.7089430000000005,Harsh Mariwala,Mumbai,Consumer goods,['Food & Beverage'],India,1798799402100,M,4.71,2027-01-01 16:00:02.100
-921,4617.957,4.6179570000000005,P.V. Ramprasad Reddy,Hyderabad,Pharmaceuticals,['Healthcare'],India,1798799402100,M,4.62,2027-01-01 16:00:02.100
-929,4581.866,4.581866,Nusli Wadia,Mumbai,Consumer goods,['Food & Beverage'],India,1798799402100,M,4.58,2027-01-01 16:00:02.100
-951,4468.328,4.4683280000000005,Ranjan Pai,Bangalore,"Education, healthcare",['Healthcare'],India,1798799402100,M,4.47,2027-01-01 16:00:02.100
-952,4466.672,4.466672,Vivek Jain,Delhi,Chemicals,['Manufacturing'],India,1798799402100,M,4.47,2027-01-01 16:00:02.100
-964,4404.824,4.404824,Prathap Reddy,Chennai,Healthcare,['Healthcare'],India,1798799402100,M,4.4,2027-01-01 16:00:02.100
-965,4401.775,4.401775,Karsanbhai Patel,Ahmedabad,"Consumer goods, cement",['Diversified'],India,1798799402100,M,4.4,2027-01-01 16:00:02.100
-977,4326.111,4.326111,Ajay Piramal,Mumbai,Pharmaceuticals,['Healthcare'],India,1798799402100,M,4.33,2027-01-01 16:00:02.100
-992,4248.373,4.248373,Mahendra Choksi & family,Mumbai,Paints,['Manufacturing'],India,1798799402100,M,4.25,2027-01-01 16:00:02.100
-1008,4194.636,4.194636,T.S. Kalyanaraman,Thrissur,Jewelry,['Fashion & Retail'],India,1798799402100,M,4.19,2027-01-01 16:00:02.100
-1025,4113.843,4.113843,Shekhar Bajaj,Mumbai,Diversified,['Diversified'],India,1798799402100,M,4.11,2027-01-01 16:00:02.100
-1026,4113.817,4.113817,Kumud Bajaj,Mumbai,Diversified,['Diversified'],India,1798799402100,F,4.11,2027-01-01 16:00:02.100
-1026,4113.817,4.113817,Niraj Bajaj,Mumbai,Diversified,['Diversified'],India,1798799402100,M,4.11,2027-01-01 16:00:02.100
-1037,4084.043,4.084043,N.R. Narayana Murthy,Bangalore,Software services,['Technology'],India,1798799402100,M,4.08,2027-01-01 16:00:02.100
-1041,4053.659,4.053659,Ravi Pillai,Dubai,Construction,['Construction & Engineering'],India,1798799402100,M,4.05,2027-01-01 16:00:02.100
-1045,4037.834,4.037834,Anand Mahindra,Mumbai,Diversified,['Diversified'],India,1798799402100,M,4.04,2027-01-01 16:00:02.100
-1054,4000.0,4.0,Sunny Varkey,Dubai,Education,['Service'],India,1798799402100,M,4.0,2027-01-01 16:00:02.100
-1070,3928.026,3.928026,Harindarpal Banga,Hong Kong,Commodities ,['Finance & Investments'],India,1798799402100,M,3.93,2027-01-01 16:00:02.100
-1126,3695.776,3.695776,Nadir Godrej,Mumbai,"Consumer goods, real estate",['Diversified'],India,1798799402100,M,3.7,2027-01-01 16:00:02.100
-1128,3691.537,3.691537,Harish Ahuja,Delhi,Apparel,['Manufacturing'],India,1798799402100,M,3.69,2027-01-01 16:00:02.100
-1129,3685.507,3.685507,Anil Agarwal & family,London,"mining, metals",['Metals & Mining'],India,1798799402100,M,3.69,2027-01-01 16:00:02.100
-1133,3658.613,3.658613,Satyanarayana Chava,Hyderabad,pharmaceuticals,['Healthcare'],India,1798799402100,M,3.66,2027-01-01 16:00:02.100
-1135,3650.474,3.650474,Kiran Mazumdar-Shaw,,Biopharmaceuticals,['Healthcare'],India,1798799402100,F,3.65,2027-01-01 16:00:02.100
-1155,3610.385,3.6103850000000004,Adi Godrej,Mumbai,Consumer goods,['Diversified'],India,1798799402100,M,3.61,2027-01-01 16:00:02.100
-1172,3563.328,3.563328,Leena Tewari,Mumbai,Pharmaceuticals,['Healthcare'],India,1798799402100,F,3.56,2027-01-01 16:00:02.100
-1176,3544.108,3.544108,Atul Ruia,Mumbai,Real estate,['Real Estate'],India,1798799402100,M,3.54,2027-01-01 16:00:02.100
-1190,3464.572,3.464572,Ramesh Juneja,Delhi,Pharmaceuticals,['Healthcare'],India,1798799402100,M,3.46,2027-01-01 16:00:02.100
-1196,3452.612,3.4526120000000002,Madhukar Parekh,Mumbai,Adhesives,['Manufacturing'],India,1798799402100,M,3.45,2027-01-01 16:00:02.100
-1199,3445.968,3.4459679999999997,Sanjiv Goenka,Kolkata,Diversified,['Diversified'],India,1798799402100,M,3.45,2027-01-01 16:00:02.100
-1215,3402.062,3.402062,Rajeev Juneja,Delhi,Phamaceuticals,['Healthcare'],India,1798799402100,M,3.4,2027-01-01 16:00:02.100
-1234,3364.0,3.364,Arvind Tiku,Singapore,"Renewable energy, real estate",['Energy'],India,1798799402100,M,3.36,2027-01-01 16:00:02.100
-1245,3334.052,3.3340520000000002,G. M. Rao,Bangalore,Infrastructure,['Logistics'],India,1798799402100,M,3.33,2027-01-01 16:00:02.100
-1259,3291.682,3.2916819999999998,Ajay Bhardwaj,Bangalore,Biopharma,['Healthcare'],India,1798799402100,M,3.29,2027-01-01 16:00:02.100
-1262,3278.3,3.2783,Shiv Kishan Agrawal,Nagpur,Snacks,['Food & Beverage'],India,1798799402100,M,3.28,2027-01-01 16:00:02.100
-1272,3248.548,3.248548,Alpana Dangi,Mumbai,Investments,['Finance & Investments'],India,1798799402100,F,3.25,2027-01-01 16:00:02.100
-1302,3160.177,3.160177,Nikhil Kamath,Bangalore,Financial services,['Finance & Investments'],India,1798799402100,M,3.16,2027-01-01 16:00:02.100
-1303,3158.601,3.158601,Raamdeo Agrawal,Mumbai,Financial services,['Finance & Investments'],India,1798799402100,M,3.16,2027-01-01 16:00:02.100
-1317,3109.549,3.109549,Vinod Rai Gupta,Delhi,Electrical equipment,['Manufacturing'],India,1798799402100,F,3.11,2027-01-01 16:00:02.100
-1319,3107.778,3.1077779999999997,Senapathy Gopalakrishnan,Bangalore,Software services,['Technology'],India,1798799402100,M,3.11,2027-01-01 16:00:02.100
-1320,3105.048,3.1050479999999996,Anand Deshpande,Pune,Technology,['Technology'],India,1798799402100,M,3.11,2027-01-01 16:00:02.100
-1328,3090.711,3.0907109999999998,Rajan Raheja & family,Mumbai,Diversified,['Diversified'],India,1798799402100,M,3.09,2027-01-01 16:00:02.100
-1332,3084.275,3.084275,Mahima Datla,Hyderabad,Vaccines,['Healthcare'],India,1798799402100,F,3.08,2027-01-01 16:00:02.100
-1341,3061.861,3.061861,Arun Bharat Ram,Delhi,Chemicals,['Manufacturing'],India,1798799402100,M,3.06,2027-01-01 16:00:02.100
-1408,2895.0,2.895,Karthik Sarma,New York,Hedge fund,['Finance & Investments'],India,1798799402100,M,2.9,2027-01-01 16:00:02.100
-1424,2843.725,2.843725,Lachhman Das Mittal,Delhi,Tractors,['Automotive'],India,1798799402100,M,2.84,2027-01-01 16:00:02.100
-1454,2783.262,2.783262,M.Satyanarayana Reddy,Hyderabad,Pharmaceuticals,['Healthcare'],India,1798799402100,M,2.78,2027-01-01 16:00:02.100
-1455,2782.775,2.782775,Arvind Poddar,Mumbai,Tires,['Automotive'],India,1798799402100,M,2.78,2027-01-01 16:00:02.100
-1456,2781.464,2.781464,Harsh Goenka,Mumbai,Diversified,['Diversified'],India,1798799402100,M,2.78,2027-01-01 16:00:02.100
-1461,2774.943,2.7749430000000004,Pavan Jain,Delhi,Chemicals,['Manufacturing'],India,1798799402100,M,2.77,2027-01-01 16:00:02.100
-1467,2763.4,2.7634000000000003,Manohar Lal Agarwal,Delhi,Snacks,['Food & Beverage'],India,1798799402100,M,2.76,2027-01-01 16:00:02.100
-1470,2756.398,2.7563980000000003,Devi Shetty,Bangalore,Healthcare,['Healthcare'],India,1798799402100,M,2.76,2027-01-01 16:00:02.100
-1479,2735.407,2.7354070000000004,Motilal Oswal,Mumbai,Financial services,['Finance & Investments'],India,1798799402100,M,2.74,2027-01-01 16:00:02.100
-1490,2694.332,2.6943319999999997,Prem Kumar Arora,Delhi,Pharmaceuticals,['Healthcare'],India,1798799402100,M,2.69,2027-01-01 16:00:02.100
-1497,2677.485,2.6774850000000003,Abhay Soi,Mumbai,Healthcare,['Healthcare'],India,1798799402100,M,2.68,2027-01-01 16:00:02.100
-1498,2677.015,2.677015,Anurang Jain,Aurangabad,Auto parts,['Manufacturing'],India,1798799402100,M,2.68,2027-01-01 16:00:02.100
-1502,2668.467,2.668467,Yusuf Hamied,Mumbai,Pharmaceuticals,['Healthcare'],India,1798799402100,M,2.67,2027-01-01 16:00:02.100
-1517,2642.031,2.642031,Aditya Khemka,Delhi,Security solutions,['Manufacturing'],India,1798799402100,M,2.64,2027-01-01 16:00:02.100
-1546,2615.793,2.615793,Sanjeev Bikhchandani,Delhi,Internet,['Technology'],India,1798799402100,M,2.62,2027-01-01 16:00:02.100
-1606,2482.67,2.48267,Lalit Khaitan,Delhi,alcohol,['Food & Beverage'],India,1798799402100,M,2.48,2027-01-01 16:00:02.100
-1607,2482.214,2.482214,Nandan Nilekani,Bangalore,Software services,['Technology'],India,1798799402100,M,2.48,2027-01-01 16:00:02.100
-1610,2475.958,2.475958,Satish Mehta,Pune,Pharmaceuticals,['Healthcare'],India,1798799402100,M,2.48,2027-01-01 16:00:02.100
-1611,2474.487,2.474487,Sunil Vachani,Delhi,Electronics,['Manufacturing'],India,1798799402100,M,2.47,2027-01-01 16:00:02.100
-1658,2415.122,2.4151219999999998,Kalanithi Maran,Chennai,Media,['Media & Entertainment'],India,1798799402100,M,2.42,2027-01-01 16:00:02.100
-1676,2390.365,2.3903649999999996,Deepinder Goyal,Gurgaon,Food delivery service,['Service'],India,1798799402100,M,2.39,2027-01-01 16:00:02.100
-1693,2358.909,2.358909,Ashwin Desai,Surat,Specialty chemicals,['Manufacturing'],India,1798799402100,M,2.36,2027-01-01 16:00:02.100
-1695,2356.392,2.356392,Gurbachan Singh Dhingra,Delhi,Paints,['Manufacturing'],India,1798799402100,M,2.36,2027-01-01 16:00:02.100
-1695,2356.392,2.356392,Kuldip Singh Dhingra,Delhi,Paints,['Manufacturing'],India,1798799402100,M,2.36,2027-01-01 16:00:02.100
-1697,2356.1,2.3561,Ajay Parekh,Mumbai,Adhesives,['Manufacturing'],India,1798799402100,M,2.36,2027-01-01 16:00:02.100
-1710,2340.135,2.340135,Narendrakumar Parekh,Mumbai,Adhesives,['Manufacturing'],India,1798799402100,M,2.34,2027-01-01 16:00:02.100
-1721,2326.205,2.326205,Rishad Naoroji,Mumbai,"Consumer goods, real estate",['Diversified'],India,1798799402100,M,2.33,2027-01-01 16:00:02.100
-1749,2284.324,2.2843240000000002,Acharya Balkrishna,Haridwar,Consumer goods,['Food & Beverage'],India,1798799402100,M,2.28,2027-01-01 16:00:02.100
-1788,2242.402,2.2424020000000002,Jupally Rameshwar Rao,Hyderabad,Real estate,['Real Estate'],India,1798799402100,M,2.24,2027-01-01 16:00:02.100
-1790,2232.448,2.2324479999999998,Surender Saluja,Hyderabad,Solar energy,['Energy'],India,1798799402100,M,2.23,2027-01-01 16:00:02.100
-1791,2231.913,2.231913,Manoj Upadhyay,Gurgaon,solar energy,['Energy'],India,1798799402100,M,2.23,2027-01-01 16:00:02.100
-1814,2197.963,2.197963,T. Satishkumar,Erode,Dairy products,['Food & Beverage'],India,1798799402100,M,2.2,2027-01-01 16:00:02.100
-1828,2183.76,2.1837600000000004,Basudeo Singh,Mumbai,Pharmaceuticals,['Healthcare'],India,1798799402100,M,2.18,2027-01-01 16:00:02.100
-1850,2154.338,2.154338,Kabir Mulchandani,Dubai,Real estate,['Real Estate'],India,1798799402100,M,2.15,2027-01-01 16:00:02.100
-1853,2152.016,2.152016,Kishore Jain,Chennai,Jewellery,['Fashion & Retail'],India,1798799402100,M,2.15,2027-01-01 16:00:02.100
-1868,2127.646,2.1276460000000004,Anju Agarwal,Chennai,Pharmaceuticals,['Healthcare'],India,1798799402100,F,2.13,2027-01-01 16:00:02.100
-1896,2100.0,2.1,Aravind Srinivas,San Francisco,Artificial intelligence ,['Technology'],India,1798799402100,M,2.1,2027-01-01 16:00:02.100
-1901,2099.837,2.099837,Anu Aga,Pune,Engineering,['Construction & Engineering'],India,1798799402100,F,2.1,2027-01-01 16:00:02.100
-1912,2089.501,2.0895010000000003,Bina Chhabria,Mumbai,Alcoholic beverages,['Food & Beverage'],India,1798799402100,F,2.09,2027-01-01 16:00:02.100
-1913,2088.896,2.088896,Inder Jaisinghani,Mumbai,Cables & wires,['Manufacturing'],India,1798799402100,M,2.09,2027-01-01 16:00:02.100
-1934,2066.038,2.066038,Radha Vembu,Chennai,Business software,['Technology'],India,1798799402100,F,2.07,2027-01-01 16:00:02.100
-1943,2057.473,2.057473,George Alexander Muthoot,Ernakulam,Financial services,['Finance & Investments'],India,1798799402100,M,2.06,2027-01-01 16:00:02.100
-1943,2057.473,2.057473,George Jacob Muthoot,Trivandrum,Financial services,['Finance & Investments'],India,1798799402100,M,2.06,2027-01-01 16:00:02.100
-1943,2057.473,2.057473,George Thomas Muthoot,Kottayam,Financial services,['Finance & Investments'],India,1798799402100,M,2.06,2027-01-01 16:00:02.100
-1943,2057.473,2.057473,Sara George Muthoot,Delhi,Financial services,['Finance & Investments'],India,1798799402100,F,2.06,2027-01-01 16:00:02.100
-1952,2051.423,2.0514229999999998,Azad Moopen,Dubai,Healthcare,['Healthcare'],India,1798799402100,M,2.05,2027-01-01 16:00:02.100
-1957,2043.397,2.043397,Mrudula Parekh,Mumbai,Adhesives,['Manufacturing'],India,1798799402100,F,2.04,2027-01-01 16:00:02.100
-1976,2027.288,2.027288,Ramesh Jaisinghani,Mumbai,Cables and wires,['Manufacturing'],India,1798799402100,M,2.03,2027-01-01 16:00:02.100
-1977,2026.288,2.026288,Ajay Jaisinghani,Mumbai,Wires and cables,['Manufacturing'],India,1798799402100,M,2.03,2027-01-01 16:00:02.100
-1982,2019.841,2.019841,G. Rajendran,Chennai,Jewellery,['Fashion & Retail'],India,1798799402100,M,2.02,2027-01-01 16:00:02.100
-2001,2007.448,2.007448,Arvind Lal,Delhi,Medical diagnostics,['Healthcare'],India,1798799402100,M,2.01,2027-01-01 16:00:02.100
-2011,2003.046,2.003046,K. Dinesh,Bangalore,Software services,['Technology'],India,1798799402100,M,2.0,2027-01-01 16:00:02.100
-2021,1998.598,1.9985979999999999,Hemendra Kothari,Mumbai,Financial services,['Finance & Investments'],India,1798799402100,M,2.0,2027-01-01 16:00:02.100
-2029,1991.065,1.991065,P.V. Krishna Reddy,Hyderabad,Infrastructure,['Construction & Engineering'],India,1798799402100,M,1.99,2027-01-01 16:00:02.100
-2065,1954.827,1.954827,Vivek Chand Burman,Delhi,Consumer goods,['Food & Beverage'],India,1798799402100,M,1.95,2027-01-01 16:00:02.100
-2066,1954.222,1.954222,Bhadresh Shah,Ahmedabad,Engineering,['Manufacturing'],India,1798799402100,M,1.95,2027-01-01 16:00:02.100
-2082,1934.733,1.934733,Shamsheer Vayalil,Abu Dhabi,Healthcare,['Healthcare'],India,1798799402100,M,1.93,2027-01-01 16:00:02.100
-2089,1927.099,1.927099,Shrikant Badve,Pune,auto parts,['Automotive'],India,1798799402100,M,1.93,2027-01-01 16:00:02.100
-2093,1920.557,1.920557,Chirayu Amin,Baroda,Pharmaceuticals,['Healthcare'],India,1798799402100,M,1.92,2027-01-01 16:00:02.100
-2095,1916.815,1.9168150000000002,P.P. Reddy,Hyderabad,Infrastructure,['Construction & Engineering'],India,1798799402100,M,1.92,2027-01-01 16:00:02.100
-2107,1904.917,1.904917,Habil Khorakiwala,Mumbai,pharmaceuticals,['Healthcare'],India,1798799402100,M,1.9,2027-01-01 16:00:02.100
-2130,1874.141,1.874141,Pawan Munjal,Delhi,Motorcycles,['Automotive'],India,1798799402100,M,1.87,2027-01-01 16:00:02.100
-2150,1857.967,1.8579670000000001,Girdhari Lal Bawri,Mumbai,Pharmaceuticals,['Healthcare'],India,1798799402100,M,1.86,2027-01-01 16:00:02.100
-2157,1853.55,1.85355,R.G. Chandramogan,Chennai,Dairy,['Food & Beverage'],India,1798799402100,M,1.85,2027-01-01 16:00:02.100
-2173,1832.684,1.832684,Rafique Malik,Mumbai,Footwear,['Fashion & Retail'],India,1798799402100,M,1.83,2027-01-01 16:00:02.100
-2178,1827.745,1.827745,Premchand Godha,Mumbai,Pharmaceuticals,['Healthcare'],India,1798799402100,M,1.83,2027-01-01 16:00:02.100
-2206,1804.735,1.804735,Chaitanya Desai,Mumbai,Electric cables,['Manufacturing'],India,1798799402100,M,1.8,2027-01-01 16:00:02.100
-2206,1804.735,1.804735,Kushal Desai,Mumbai,Electrical cables,['Manufacturing'],India,1798799402100,M,1.8,2027-01-01 16:00:02.100
-2211,1803.429,1.8034290000000002,Banwari Lal Bawri,Mumbai,Pharmaceuticals,['Healthcare'],India,1798799402100,M,1.8,2027-01-01 16:00:02.100
-2228,1796.713,1.796713,Suman Munjal,Delhi,Motorcycles,['Automotive'],India,1798799402100,M,1.8,2027-01-01 16:00:02.100
-2232,1789.41,1.7894100000000002,Renu Munjal,Delhi,Motorcycles,['Automotive'],India,1798799402100,F,1.79,2027-01-01 16:00:02.100
-2251,1779.273,1.7792729999999999,Jitendra Virwani,Bangalore,Real estate,['Real Estate'],India,1798799402100,M,1.78,2027-01-01 16:00:02.100
-2292,1740.536,1.740536,Sandeep Engineer,Ahmedabad,Plastic pipes,['Manufacturing'],India,1798799402100,M,1.74,2027-01-01 16:00:02.100
-2312,1722.302,1.722302,Ronnie Screwvala,Mumbai,"edtech, entertainment",['Media & Entertainment'],India,1798799402100,M,1.72,2027-01-01 16:00:02.100
-2317,1716.6,1.7166,Madhusudan Agarwal,New Dehli,Indian sweets and snacks,['Food & Beverage'],India,1798799402100,M,1.72,2027-01-01 16:00:02.100
-2335,1703.026,1.7030260000000002,Naresh Jain,Mumbai,Auto components,['Automotive'],India,1798799402100,M,1.7,2027-01-01 16:00:02.100
-2350,1694.743,1.6947429999999999,Sachin Agarwal,Lucknow,Metal castings,['Manufacturing'],India,1798799402100,M,1.69,2027-01-01 16:00:02.100
-2352,1693.966,1.6939659999999999,Girdhari Jaisinghani,Mumbai,Cables & wires,['Manufacturing'],India,1798799402100,M,1.69,2027-01-01 16:00:02.100
-2354,1692.62,1.6926199999999998,Kapil Bhatia,Delhi,Aviation,['Service'],India,1798799402100,M,1.69,2027-01-01 16:00:02.100
-2357,1688.833,1.688833,Vijay Shekhar Sharma,Delhi,financial technology,['Service'],India,1798799402100,M,1.69,2027-01-01 16:00:02.100
-2395,1658.795,1.658795,Rahul Dhoot,Aurangabad,Auto components,['Automotive'],India,1798799402100,M,1.66,2027-01-01 16:00:02.100
-2397,1656.381,1.656381,Shyam Bhartia,Delhi,"Pharmaceuticals, food",['Healthcare'],India,1798799402100,M,1.66,2027-01-01 16:00:02.100
-2405,1650.039,1.650039,Hari Bhartia,Delhi,Diversified,['Diversified'],India,1798799402100,M,1.65,2027-01-01 16:00:02.100
-2417,1627.92,1.62792,Aloke Lohia,Bangkok,Petrochemicals,['Manufacturing'],India,1798799402100,M,1.63,2027-01-01 16:00:02.100
-2428,1621.394,1.621394,Alakh Pandey,Noida,Edtech,['Technology'],India,1798799402100,M,1.62,2027-01-01 16:00:02.100
-2428,1621.394,1.621394,Prateek Boob,Noida,Edtech,['Technology'],India,1798799402100,M,1.62,2027-01-01 16:00:02.100
-2432,1619.888,1.619888,Irfan Razack,Bangalore,Real estate,['Real Estate'],India,1798799402100,M,1.62,2027-01-01 16:00:02.100
-2433,1619.87,1.61987,Noaman Razack,Bangalore,Real estate,['Real Estate'],India,1798799402100,M,1.62,2027-01-01 16:00:02.100
-2433,1619.87,1.61987,Rezwan Razack,Bangalore,Real estate,['Real Estate'],India,1798799402100,M,1.62,2027-01-01 16:00:02.100
-2484,1576.402,1.576402,Sanjay Agarwal,Jaipur,Banking,['Finance & Investments'],India,1798799402100,M,1.58,2027-01-01 16:00:02.100
-2485,1575.502,1.575502,G.V. Prasad,Hyderabad,Pharmaceuticals,['Healthcare'],India,1798799402100,M,1.58,2027-01-01 16:00:02.100
-2496,1570.191,1.5701910000000001,Satish Reddy,Hyderabad,Pharmaceuticals,['Healthcare'],India,1798799402100,M,1.57,2027-01-01 16:00:02.100
-2526,1547.43,1.54743,S.D. Shibulal,Bangalore,Software services,['Technology'],India,1798799402100,M,1.55,2027-01-01 16:00:02.100
-2539,1539.43,1.53943,Sujit Bhayani,Vadodara,Specialty chemicals,['Healthcare'],India,1798799402100,M,1.54,2027-01-01 16:00:02.100
-2555,1521.433,1.521433,Sekar Vembu,Chennai,Business software,['Technology'],India,1798799402100,M,1.52,2027-01-01 16:00:02.100
-2560,1517.381,1.517381,Ravi S.,Coimbatore,Automotive components,['Automotive'],India,1798799402100,M,1.52,2027-01-01 16:00:02.100
-2584,1500.227,1.5002270000000002,Naresh Trehan,Delhi,Hospitals,['Healthcare'],India,1798799402100,M,1.5,2027-01-01 16:00:02.100
-2585,1500.0,1.5,Prasanna Sankar,Singapore,software,['Technology'],India,1798799402100,M,1.5,2027-01-01 16:00:02.100
-2601,1491.878,1.491878,Onkar Kanwar,Delhi,Tires,['Automotive'],India,1798799402100,M,1.49,2027-01-01 16:00:02.100
-2612,1485.569,1.485569,Lalit Keshre,Mumbai,Financial Services,['Finance & Investments'],India,1798799402100,M,1.49,2027-01-01 16:00:02.100
-2623,1473.392,1.473392,Surjit Kumar Gupta,Delhi,Electrical equipment,['Manufacturing'],India,1798799402100,M,1.47,2027-01-01 16:00:02.100
-2646,1451.307,1.4513070000000001,Ravi Modi,Kolkata,Readymade garments,['Fashion & Retail'],India,1798799402100,M,1.45,2027-01-01 16:00:02.100
-2650,1448.874,1.448874,Rajeev Gulati,Delhi,Food,['Food & Beverage'],India,1798799402100,M,1.45,2027-01-01 16:00:02.100
-2652,1445.008,1.445008,Ranga Raju Kanumuri,Hyderabad,Pharma,['Healthcare'],India,1798799402100,M,1.45,2027-01-01 16:00:02.100
-2658,1440.587,1.440587,Paritosh Garg,Ludhiana,Manufacturing,['Manufacturing'],India,1798799402100,M,1.44,2027-01-01 16:00:02.100
-2664,1435.91,1.43591,Anand Burman,Delhi,Consumer goods,['Food & Beverage'],India,1798799402100,M,1.44,2027-01-01 16:00:02.100
-2678,1424.291,1.424291,Vidit Aatrey,Bangalore,E-commerce,['Fashion & Retail'],India,1798799402100,M,1.42,2027-01-01 16:00:02.100
-2693,1415.06,1.41506,Kiran Kumar Jain,Chennai,Gold jewelry retailing,['Fashion & Retail'],India,1798799402100,M,1.42,2027-01-01 16:00:02.100
-2701,1410.074,1.410074,Binny Bansal,Singapore,Flipkart,['Technology'],India,1798799402100,M,1.41,2027-01-01 16:00:02.100
-2717,1400.665,1.400665,D.V. Manjunatha,Bangalore,Solar panels,['Energy'],India,1798799402100,M,1.4,2027-01-01 16:00:02.100
-2731,1394.999,1.394999,Nanu Gupta,Mumbai,Retail,['Fashion & Retail'],India,1798799402100,M,1.39,2027-01-01 16:00:02.100
-2741,1388.11,1.38811,Rajesh Sharma,Mumbai,Finance,['Finance & Investments'],India,1798799402100,M,1.39,2027-01-01 16:00:02.100
-2747,1382.36,1.3823599999999998,Saroj Rani Gupta,Delhi,Steel tubes,['Manufacturing'],India,1798799402100,F,1.38,2027-01-01 16:00:02.100
-2778,1357.705,1.357705,Subbamma Jasti,Hyderabad,Pharmaceuticals,['Healthcare'],India,1798799402100,F,1.36,2027-01-01 16:00:02.100
-2783,1353.458,1.353458,Anil Gupta,New Delhi,Cables,['Manufacturing'],India,1798799402100,M,1.35,2027-01-01 16:00:02.100
-2813,1329.462,1.329462,Bhikhabai Virani,Rajkot,Snacks,['Food & Beverage'],India,1798799402100,M,1.33,2027-01-01 16:00:02.100
-2849,1312.479,1.312479,Dhruv Sawhney,Dubai,"Engineering, sugar",['Construction & Engineering'],India,1798799402101,M,1.31,2027-01-01 16:00:02.101
-2862,1301.53,1.30153,Mofatraj Munot,Mumbai,Real estate,['Real Estate'],India,1798799402101,M,1.3,2027-01-01 16:00:02.101
-2866,1298.192,1.298192,Aluru Jagadish Prasad,Hyderabad,Batteries,['Manufacturing'],India,1798799402101,M,1.3,2027-01-01 16:00:02.101
-2939,1248.532,1.248532,Krishna Kumar Bangur,Kolkata,Graphite electrodes,['Manufacturing'],India,1798799402101,M,1.25,2027-01-01 16:00:02.101
-2943,1246.746,1.2467460000000001,Bhaskara Rao Bollineni,Hyderabad,Healthcare,['Healthcare'],India,1798799402101,M,1.25,2027-01-01 16:00:02.101
-2950,1240.561,1.240561,Peyush Bansal,Faridabad,Retail,['Fashion & Retail'],India,1798799402101,M,1.24,2027-01-01 16:00:02.101
-2968,1224.747,1.224747,Mustafa Hamied,Mumbai,Pharmaceuticals,['Healthcare'],India,1798799402101,M,1.22,2027-01-01 16:00:02.101
-2994,1206.443,1.206443,Kirtikumar Mehta,Ahmedabad,Pharma,['Healthcare'],India,1798799402101,,1.21,2027-01-01 16:00:02.101
-3013,1194.455,1.1944549999999998,Vinod Saraf,Mumbai,Chemicals,['Manufacturing'],India,1798799402101,M,1.19,2027-01-01 16:00:02.101
-3018,1189.964,1.189964,Parakramsinh Jadeja,Rajkot,Manufacturing,['Manufacturing'],India,1798799402101,M,1.19,2027-01-01 16:00:02.101
-3028,1181.867,1.181867,Sanjeev Shah,Mumbai,Foods ,['Food & Beverage'],India,1798799402101,M,1.18,2027-01-01 16:00:02.101
-3063,1160.07,1.16007,Deepak Mehta,Vadodara,Chemicals,['Manufacturing'],India,1798799402101,M,1.16,2027-01-01 16:00:02.101
-3064,1160.046,1.1600460000000001,Sachin Bansal,Bangalore,Flipkart,['Fashion & Retail'],India,1798799402101,M,1.16,2027-01-01 16:00:02.101
-3081,1140.067,1.140067,C.C. Paarthipan,Chennai,pharmaceuticals,['Healthcare'],India,1798799402101,M,1.14,2027-01-01 16:00:02.101
-3093,1128.353,1.1283530000000002,Vijay Agarwal,Faridabad,Construction equipment,['Automotive'],India,1798799402101,M,1.13,2027-01-01 16:00:02.101
-3118,1118.398,1.118398,Suresh Krishna,Chennai,Auto parts,['Automotive'],India,1798799402101,M,1.12,2027-01-01 16:00:02.101
-3120,1117.023,1.1170229999999999,Kuldip Rathee,New Delhi,Auto ancillaries,['Automotive'],India,1798799402101,M,1.12,2027-01-01 16:00:02.101
-3129,1107.879,1.1078789999999998,Chandubhai Virani,Rajkot,Snacks,['Food & Beverage'],India,1798799402101,M,1.11,2027-01-01 16:00:02.101
-3129,1107.879,1.1078789999999998,Kanjibhai Virani,Rajkot,Snacks,['Food & Beverage'],India,1798799402101,M,1.11,2027-01-01 16:00:02.101
-3138,1103.154,1.103154,Kalpana Parekh,Mumbai,Adhesives,['Manufacturing'],India,1798799402101,F,1.1,2027-01-01 16:00:02.101
-3167,1083.786,1.0837860000000001,Viren Doshi,Mumbai,Solar modules,['Energy'],India,1798799402101,M,1.08,2027-01-01 16:00:02.101
-3234,1045.48,1.04548,Kochouseph Chittilappilly,Kochi,Electrical appliances,['Manufacturing'],India,1798799402101,M,1.05,2027-01-01 16:00:02.101
-3237,1042.947,1.0429469999999998,Rakesh Chopdar,,Aerospace engineering,['Manufacturing'],India,1798799402101,,1.04,2027-01-01 16:00:02.101
-3254,1031.325,1.031325,Harshil Mathur,Bangalore,Fintech,['Finance & Investments'],India,1798799402101,M,1.03,2027-01-01 16:00:02.101
-3254,1031.325,1.031325,Shashank Kumar,Bangalore,Fintech,['Finance & Investments'],India,1798799402101,M,1.03,2027-01-01 16:00:02.101
-3279,1017.716,1.017716,Salil Singhal,Delhi,Agrochemicals,['Manufacturing'],India,1798799402101,M,1.02,2027-01-01 16:00:02.101
-3318,992.911,0.992911,Analjit Singh,Delhi,Diversified,['Diversified'],India,1798799402101,M,0.99,2027-01-01 16:00:02.101
+22,85407.122,85.407122,Mukesh Ambani,Mumbai,Diversified,['Diversified'],India,1798828502097,M,85.41,2027-01-02 00:05:02.097
+27,72658.093,72.658093,Gautam Adani,Ahmedabad,"Infrastructure, commodities",['Diversified'],India,1798828502097,M,72.66,2027-01-02 00:05:02.097
+51,39625.655,39.625655,Savitri Jindal & family,Hisar,Steel,['Metals & Mining'],India,1798828502097,F,39.63,2027-01-02 00:05:02.097
+78,32034.504,32.034504,Cyrus Poonawalla,Pune,Vaccines,['Healthcare'],India,1798828502097,M,32.03,2027-01-02 00:05:02.097
+79,31558.025,31.558025,Shiv Nadar,Delhi,Software services,['Technology'],India,1798828502097,M,31.56,2027-01-02 00:05:02.097
+81,30478.566,30.478565999999997,Dilip Shanghvi,Mumbai,Pharmaceuticals,['Healthcare'],India,1798828502097,M,30.48,2027-01-02 00:05:02.097
+86,29464.857,29.464857,Lakshmi Mittal,,Steel,['Metals & Mining'],India,1798828502097,M,29.46,2027-01-02 00:05:02.097
+126,22276.669,22.276669000000002,Kumar Birla,Mumbai,Diversified,['Diversified'],India,1798828502097,M,22.28,2027-01-02 00:05:02.097
+141,19702.388,19.702388,Murali Divi & family,Hyderabad,Pharmaceuticals,['Healthcare'],India,1798828502097,M,19.7,2027-01-02 00:05:02.097
+171,17025.664,17.025664,Uday Kotak,Mumbai,Banking,['Finance & Investments'],India,1798828502097,M,17.03,2027-01-02 00:05:02.097
+187,16009.165,16.009165,Kushal Pal Singh,London,Real estate,['Real Estate'],India,1798828502097,M,16.01,2027-01-02 00:05:02.097
+211,14256.136,14.256136,Sunil Mittal,Delhi,Telecom,['Telecom'],India,1798828502097,M,14.26,2027-01-02 00:05:02.097
+216,13993.083,13.993083,Radhakishan Damani,Mumbai,"Retail, investments",['Fashion & Retail'],India,1798828502097,M,13.99,2027-01-02 00:05:02.097
+225,13581.198,13.581198,Vikram Lal & family,Delhi,Motorcycles,['Automotive'],India,1798828502097,M,13.58,2027-01-02 00:05:02.097
+306,11031.991,11.031991,Pankaj Patel,Ahmedabad,Pharmaceuticals,['Healthcare'],India,1798828502097,M,11.03,2027-01-02 00:05:02.097
+324,10611.789,10.611789,Ravi Jaipuria,Delhi,"Soft drinks, fast food",['Food & Beverage'],India,1798828502097,M,10.61,2027-01-02 00:05:02.097
+379,9326.097,9.326096999999999,Rajan Mittal,Delhi,Telecom,['Telecom'],India,1798828502097,M,9.33,2027-01-02 00:05:02.097
+382,9302.388,9.302388,Rakesh Mittal,Delhi,Telecom,['Telecom'],India,1798828502097,M,9.3,2027-01-02 00:05:02.097
+418,8790.068,8.790068,Rekha Jhunjhunwala,Mumbai,Investments,['Finance & Investments'],India,1798828502097,F,8.79,2027-01-02 00:05:02.097
+435,8519.486,8.519486,Satyanarayan Nuwal,Nagpur,Industrial explosives,['Manufacturing'],India,1798828502097,M,8.52,2027-01-02 00:05:02.097
+439,8481.788,8.481788,Sudhir Mehta,Ahmedabad,"Pharmaceuticals, power",['Healthcare'],India,1798828502097,M,8.48,2027-01-02 00:05:02.097
+440,8481.67,8.48167,Samir Mehta,Ahmedabad,"Pharmaceuticals, power",['Healthcare'],India,1798828502097,M,8.48,2027-01-02 00:05:02.097
+442,8445.8,8.445799999999998,Hasmukh Chudgar & family,Ahmedabad,Pharmaceuticals,['Healthcare'],India,1798828502097,M,8.45,2027-01-02 00:05:02.097
+459,8131.007,8.131007,Azim Premji,Bangalore,Software services,['Technology'],India,1798828502097,M,8.13,2027-01-02 00:05:02.097
+496,7828.819,7.828819,Venu Srinivasan,Chennai,Two-wheelers,['Automotive'],India,1798828502097,M,7.83,2027-01-02 00:05:02.097
+525,7555.631,7.555631,Rahul Bhatia,Delhi,Aviation,['Service'],India,1798828502097,M,7.56,2027-01-02 00:05:02.097
+533,7416.812,7.416812,Mangal Prabhat Lodha,Mumbai,Real estate,['Real Estate'],India,1798828502097,M,7.42,2027-01-02 00:05:02.097
+635,6253.323,6.253323,Falguni Nayar,Mumbai,Retailing,['Fashion & Retail'],India,1798828502097,F,6.25,2027-01-02 00:05:02.097
+662,6000.0,6.0,Renuka Jagtiani,Dubai,Retail,['Fashion & Retail'],India,1798828502097,F,6.0,2027-01-02 00:05:02.097
+664,5994.234,5.9942340000000005,Chandru Raheja,Mumbai,Real estate,['Real Estate'],India,1798828502097,M,5.99,2027-01-02 00:05:02.097
+688,5929.148,5.9291480000000005,Abhay Firodia,Pune,Automobiles,['Automotive'],India,1798828502097,M,5.93,2027-01-02 00:05:02.097
+694,5873.312,5.873312,M.A. Yusuff Ali,Abu Dhabi,Retail,['Fashion & Retail'],India,1798828502097,M,5.87,2027-01-02 00:05:02.097
+701,5845.059,5.845059,Balkrishan Goenka,Mumbai,Diversified,['Manufacturing'],India,1798828502097,M,5.85,2027-01-02 00:05:02.097
+707,5789.523,5.789523,Kailashchandra Nuwal,Nagpur,Industrial explosives,['Manufacturing'],India,1798828502097,M,5.79,2027-01-02 00:05:02.097
+715,5738.173,5.738173,Rajiv Bajaj,Pune,Diversified,['Diversified'],India,1798828502097,M,5.74,2027-01-02 00:05:02.097
+715,5738.173,5.738173,Sanjiv Bajaj,Pune,Diversified,['Diversified'],India,1798828502097,M,5.74,2027-01-02 00:05:02.097
+756,5528.876,5.528876,Joy Alukkas,Cochin,Jewelry,['Fashion & Retail'],India,1798828502097,M,5.53,2027-01-02 00:05:02.097
+762,5492.739,5.492738999999999,Gopikishan Damani,Mumbai,"Retail, investments",['Fashion & Retail'],India,1798828502097,M,5.49,2027-01-02 00:05:02.097
+763,5486.644,5.486644,Benu Gopal Bangur,Kolkata,Cement,['Manufacturing'],India,1798828502097,M,5.49,2027-01-02 00:05:02.097
+817,5135.838,5.135838,Nirmal Minda,Gurgaon,Auto parts,['Automotive'],India,1798828502097,M,5.14,2027-01-02 00:05:02.097
+818,5131.537,5.131537000000001,Jamshyd Godrej,Mumbai,"Consumer goods, real estate",['Real Estate'],India,1798828502097,M,5.13,2027-01-02 00:05:02.097
+819,5131.533,5.131533,Smita Crishna Godrej,Mumbai,Consumer goods,['Diversified'],India,1798828502097,F,5.13,2027-01-02 00:05:02.097
+831,5065.625,5.065625,B. Partha Saradhi Reddy,Hyderabad,Pharmaceuticals,['Healthcare'],India,1798828502097,M,5.07,2027-01-02 00:05:02.097
+836,5047.109,5.047109000000001,Vikas Oberoi,Mumbai,Real estate,['Real Estate'],India,1798828502097,M,5.05,2027-01-02 00:05:02.097
+870,4870.158,4.870158,Baba Kalyani,Pune,Engineering,['Automotive'],India,1798828502097,M,4.87,2027-01-02 00:05:02.097
+876,4820.836,4.820836,Nithin Kamath,Bangalore,Financial services,['Finance & Investments'],India,1798828502097,M,4.82,2027-01-02 00:05:02.097
+902,4719.522,4.7195219999999996,Harsh Mariwala,Mumbai,Consumer goods,['Food & Beverage'],India,1798828502097,M,4.72,2027-01-02 00:05:02.097
+915,4628.332,4.628332,P.V. Ramprasad Reddy,Hyderabad,Pharmaceuticals,['Healthcare'],India,1798828502097,M,4.63,2027-01-02 00:05:02.097
+927,4592.159,4.592159,Nusli Wadia,Mumbai,Consumer goods,['Food & Beverage'],India,1798828502097,M,4.59,2027-01-02 00:05:02.097
+946,4478.366,4.478366,Ranjan Pai,Bangalore,"Education, healthcare",['Healthcare'],India,1798828502097,M,4.48,2027-01-02 00:05:02.097
+947,4476.707,4.476707,Vivek Jain,Delhi,Chemicals,['Manufacturing'],India,1798828502097,M,4.48,2027-01-02 00:05:02.097
+963,4414.719,4.414719,Prathap Reddy,Chennai,Healthcare,['Healthcare'],India,1798828502097,M,4.41,2027-01-02 00:05:02.097
+964,4402.358,4.402358,Karsanbhai Patel,Ahmedabad,"Consumer goods, cement",['Diversified'],India,1798828502097,M,4.4,2027-01-02 00:05:02.097
+974,4335.83,4.33583,Ajay Piramal,Mumbai,Pharmaceuticals,['Healthcare'],India,1798828502097,M,4.34,2027-01-02 00:05:02.097
+988,4257.917,4.257917,Mahendra Choksi & family,Mumbai,Paints,['Manufacturing'],India,1798828502097,M,4.26,2027-01-02 00:05:02.097
+998,4204.059,4.204059,T.S. Kalyanaraman,Thrissur,Jewelry,['Fashion & Retail'],India,1798828502097,M,4.2,2027-01-02 00:05:02.097
+1020,4123.085,4.123085,Shekhar Bajaj,Mumbai,Diversified,['Diversified'],India,1798828502097,M,4.12,2027-01-02 00:05:02.097
+1021,4123.058,4.123058,Kumud Bajaj,Mumbai,Diversified,['Diversified'],India,1798828502097,F,4.12,2027-01-02 00:05:02.097
+1021,4123.058,4.123058,Niraj Bajaj,Mumbai,Diversified,['Diversified'],India,1798828502097,M,4.12,2027-01-02 00:05:02.097
+1031,4093.218,4.093218,N.R. Narayana Murthy,Bangalore,Software services,['Technology'],India,1798828502097,M,4.09,2027-01-02 00:05:02.097
+1043,4048.315,4.048315,Ravi Pillai,Dubai,Construction,['Construction & Engineering'],India,1798828502097,M,4.05,2027-01-02 00:05:02.097
+1044,4045.975,4.045975,Anand Mahindra,Mumbai,Diversified,['Diversified'],India,1798828502097,M,4.05,2027-01-02 00:05:02.097
+1053,4000.0,4.0,Sunny Varkey,Dubai,Education,['Service'],India,1798828502097,M,4.0,2027-01-02 00:05:02.097
+1070,3928.706,3.928706,Harindarpal Banga,Hong Kong,Commodities ,['Finance & Investments'],India,1798828502097,M,3.93,2027-01-02 00:05:02.097
+1116,3714.716,3.7147159999999997,Anil Agarwal & family,London,"mining, metals",['Metals & Mining'],India,1798828502097,M,3.71,2027-01-02 00:05:02.097
+1124,3704.078,3.704078,Nadir Godrej,Mumbai,"Consumer goods, real estate",['Diversified'],India,1798828502097,M,3.7,2027-01-02 00:05:02.097
+1126,3699.826,3.699826,Harish Ahuja,Delhi,Apparel,['Manufacturing'],India,1798828502097,M,3.7,2027-01-02 00:05:02.097
+1131,3666.832,3.666832,Satyanarayana Chava,Hyderabad,pharmaceuticals,['Healthcare'],India,1798828502097,M,3.67,2027-01-02 00:05:02.097
+1133,3658.348,3.658348,Kiran Mazumdar-Shaw,,Biopharmaceuticals,['Healthcare'],India,1798828502097,F,3.66,2027-01-02 00:05:02.097
+1143,3618.496,3.618496,Adi Godrej,Mumbai,Consumer goods,['Diversified'],India,1798828502097,M,3.62,2027-01-02 00:05:02.097
+1164,3571.333,3.571333,Leena Tewari,Mumbai,Pharmaceuticals,['Healthcare'],India,1798828502097,F,3.57,2027-01-02 00:05:02.097
+1175,3551.438,3.551438,Atul Ruia,Mumbai,Real estate,['Real Estate'],India,1798828502097,M,3.55,2027-01-02 00:05:02.097
+1195,3472.355,3.472355,Ramesh Juneja,Delhi,Pharmaceuticals,['Healthcare'],India,1798828502097,M,3.47,2027-01-02 00:05:02.097
+1197,3460.368,3.460368,Madhukar Parekh,Mumbai,Adhesives,['Manufacturing'],India,1798828502097,M,3.46,2027-01-02 00:05:02.097
+1199,3453.709,3.453709,Sanjiv Goenka,Kolkata,Diversified,['Diversified'],India,1798828502097,M,3.45,2027-01-02 00:05:02.097
+1212,3409.705,3.4097049999999998,Rajeev Juneja,Delhi,Phamaceuticals,['Healthcare'],India,1798828502097,M,3.41,2027-01-02 00:05:02.097
+1225,3384.257,3.384257,Shrikant Badve,Pune,auto parts,['Automotive'],India,1798828502097,M,3.38,2027-01-02 00:05:02.097
+1231,3364.0,3.364,Arvind Tiku,Singapore,"Renewable energy, real estate",['Energy'],India,1798828502097,M,3.36,2027-01-02 00:05:02.097
+1244,3340.925,3.3409250000000004,G. M. Rao,Bangalore,Infrastructure,['Logistics'],India,1798828502097,M,3.34,2027-01-02 00:05:02.097
+1259,3299.077,3.299077,Ajay Bhardwaj,Bangalore,Biopharma,['Healthcare'],India,1798828502097,M,3.3,2027-01-02 00:05:02.097
+1262,3278.3,3.2783,Shiv Kishan Agrawal,Nagpur,Snacks,['Food & Beverage'],India,1798828502097,M,3.28,2027-01-02 00:05:02.097
+1269,3255.845,3.255845,Alpana Dangi,Mumbai,Investments,['Finance & Investments'],India,1798828502097,F,3.26,2027-01-02 00:05:02.097
+1301,3167.276,3.1672759999999998,Nikhil Kamath,Bangalore,Financial services,['Finance & Investments'],India,1798828502097,M,3.17,2027-01-02 00:05:02.097
+1303,3165.697,3.165697,Raamdeo Agrawal,Mumbai,Financial services,['Finance & Investments'],India,1798828502097,M,3.17,2027-01-02 00:05:02.097
+1316,3116.535,3.116535,Vinod Rai Gupta,Delhi,Electrical equipment,['Manufacturing'],India,1798828502097,F,3.12,2027-01-02 00:05:02.097
+1317,3114.76,3.1147600000000004,Senapathy Gopalakrishnan,Bangalore,Software services,['Technology'],India,1798828502097,M,3.11,2027-01-02 00:05:02.097
+1319,3112.023,3.112023,Anand Deshpande,Pune,Technology,['Technology'],India,1798828502097,M,3.11,2027-01-02 00:05:02.097
+1324,3097.654,3.097654,Rajan Raheja & family,Mumbai,Diversified,['Diversified'],India,1798828502097,M,3.1,2027-01-02 00:05:02.097
+1325,3091.204,3.0912040000000003,Mahima Datla,Hyderabad,Vaccines,['Healthcare'],India,1798828502097,F,3.09,2027-01-02 00:05:02.097
+1337,3068.739,3.068739,Arun Bharat Ram,Delhi,Chemicals,['Manufacturing'],India,1798828502097,M,3.07,2027-01-02 00:05:02.097
+1405,2895.0,2.895,Karthik Sarma,New York,Hedge fund,['Finance & Investments'],India,1798828502097,M,2.9,2027-01-02 00:05:02.097
+1417,2869.003,2.869003,Lachhman Das Mittal,Delhi,Tractors,['Automotive'],India,1798828502097,M,2.87,2027-01-02 00:05:02.097
+1450,2789.515,2.7895149999999997,M.Satyanarayana Reddy,Hyderabad,Pharmaceuticals,['Healthcare'],India,1798828502097,M,2.79,2027-01-02 00:05:02.097
+1451,2789.026,2.789026,Arvind Poddar,Mumbai,Tires,['Automotive'],India,1798828502097,M,2.79,2027-01-02 00:05:02.097
+1452,2787.713,2.787713,Harsh Goenka,Mumbai,Diversified,['Diversified'],India,1798828502097,M,2.79,2027-01-02 00:05:02.097
+1458,2781.177,2.781177,Pavan Jain,Delhi,Chemicals,['Manufacturing'],India,1798828502097,M,2.78,2027-01-02 00:05:02.097
+1469,2763.4,2.7634000000000003,Manohar Lal Agarwal,Delhi,Snacks,['Food & Beverage'],India,1798828502097,M,2.76,2027-01-02 00:05:02.097
+1471,2762.59,2.7625900000000003,Devi Shetty,Bangalore,Healthcare,['Healthcare'],India,1798828502097,M,2.76,2027-01-02 00:05:02.097
+1480,2741.553,2.7415529999999997,Motilal Oswal,Mumbai,Financial services,['Finance & Investments'],India,1798828502097,M,2.74,2027-01-02 00:05:02.097
+1488,2700.384,2.700384,Prem Kumar Arora,Delhi,Pharmaceuticals,['Healthcare'],India,1798828502097,M,2.7,2027-01-02 00:05:02.097
+1497,2683.5,2.6835,Abhay Soi,Mumbai,Healthcare,['Healthcare'],India,1798828502097,M,2.68,2027-01-02 00:05:02.097
+1498,2683.029,2.683029,Anurang Jain,Aurangabad,Auto parts,['Manufacturing'],India,1798828502097,M,2.68,2027-01-02 00:05:02.097
+1500,2674.462,2.674462,Yusuf Hamied,Mumbai,Pharmaceuticals,['Healthcare'],India,1798828502097,M,2.67,2027-01-02 00:05:02.097
+1510,2647.967,2.647967,Aditya Khemka,Delhi,Security solutions,['Manufacturing'],India,1798828502097,M,2.65,2027-01-02 00:05:02.097
+1540,2621.67,2.62167,Sanjeev Bikhchandani,Delhi,Internet,['Technology'],India,1798828502097,M,2.62,2027-01-02 00:05:02.097
+1602,2488.247,2.488247,Lalit Khaitan,Delhi,alcohol,['Food & Beverage'],India,1798828502097,M,2.49,2027-01-02 00:05:02.097
+1603,2487.79,2.48779,Nandan Nilekani,Bangalore,Software services,['Technology'],India,1798828502097,M,2.49,2027-01-02 00:05:02.097
+1608,2481.521,2.4815210000000003,Satish Mehta,Pune,Pharmaceuticals,['Healthcare'],India,1798828502097,M,2.48,2027-01-02 00:05:02.097
+1610,2480.046,2.4800459999999998,Sunil Vachani,Delhi,Electronics,['Manufacturing'],India,1798828502097,M,2.48,2027-01-02 00:05:02.097
+1654,2420.548,2.4205479999999997,Kalanithi Maran,Chennai,Media,['Media & Entertainment'],India,1798828502097,M,2.42,2027-01-02 00:05:02.097
+1669,2395.96,2.39596,Deepinder Goyal,Gurgaon,Food delivery service,['Service'],India,1798828502097,M,2.4,2027-01-02 00:05:02.097
+1690,2364.209,2.364209,Ashwin Desai,Surat,Specialty chemicals,['Manufacturing'],India,1798828502097,M,2.36,2027-01-02 00:05:02.097
+1691,2361.393,2.361393,Ajay Parekh,Mumbai,Adhesives,['Manufacturing'],India,1798828502097,M,2.36,2027-01-02 00:05:02.097
+1692,2361.207,2.361207,Gurbachan Singh Dhingra,Delhi,Paints,['Manufacturing'],India,1798828502097,M,2.36,2027-01-02 00:05:02.097
+1692,2361.207,2.361207,Kuldip Singh Dhingra,Delhi,Paints,['Manufacturing'],India,1798828502097,M,2.36,2027-01-02 00:05:02.097
+1703,2345.392,2.345392,Narendrakumar Parekh,Mumbai,Adhesives,['Manufacturing'],India,1798828502097,M,2.35,2027-01-02 00:05:02.097
+1714,2331.431,2.3314310000000003,Rishad Naoroji,Mumbai,"Consumer goods, real estate",['Diversified'],India,1798828502097,M,2.33,2027-01-02 00:05:02.097
+1746,2287.61,2.28761,Acharya Balkrishna,Haridwar,Consumer goods,['Food & Beverage'],India,1798828502097,M,2.29,2027-01-02 00:05:02.097
+1785,2247.439,2.247439,Jupally Rameshwar Rao,Hyderabad,Real estate,['Real Estate'],India,1798828502097,M,2.25,2027-01-02 00:05:02.097
+1790,2240.2,2.2401999999999997,Manoj Upadhyay,Gurgaon,solar energy,['Energy'],India,1798828502097,M,2.24,2027-01-02 00:05:02.097
+1791,2237.464,2.237464,Surender Saluja,Hyderabad,Solar energy,['Energy'],India,1798828502097,M,2.24,2027-01-02 00:05:02.097
+1809,2202.901,2.2029009999999998,T. Satishkumar,Erode,Dairy products,['Food & Beverage'],India,1798828502097,M,2.2,2027-01-02 00:05:02.097
+1823,2188.666,2.188666,Basudeo Singh,Mumbai,Pharmaceuticals,['Healthcare'],India,1798828502097,M,2.19,2027-01-02 00:05:02.097
+1846,2156.851,2.156851,Kishore Jain,Chennai,Jewellery,['Fashion & Retail'],India,1798828502097,M,2.16,2027-01-02 00:05:02.097
+1848,2154.338,2.154338,Kabir Mulchandani,Dubai,Real estate,['Real Estate'],India,1798828502097,M,2.15,2027-01-02 00:05:02.097
+1868,2126.79,2.12679,Anju Agarwal,Chennai,Pharmaceuticals,['Healthcare'],India,1798828502097,F,2.13,2027-01-02 00:05:02.097
+1889,2104.554,2.1045540000000003,Anu Aga,Pune,Engineering,['Construction & Engineering'],India,1798828502097,F,2.1,2027-01-02 00:05:02.097
+1894,2100.0,2.1,Aravind Srinivas,San Francisco,Artificial intelligence ,['Technology'],India,1798828502097,M,2.1,2027-01-02 00:05:02.097
+1906,2093.58,2.0935799999999998,Inder Jaisinghani,Mumbai,Cables & wires,['Manufacturing'],India,1798828502097,M,2.09,2027-01-02 00:05:02.097
+1912,2087.769,2.0877689999999998,Bina Chhabria,Mumbai,Alcoholic beverages,['Food & Beverage'],India,1798828502097,F,2.09,2027-01-02 00:05:02.097
+1927,2070.679,2.070679,Radha Vembu,Chennai,Business software,['Technology'],India,1798828502097,F,2.07,2027-01-02 00:05:02.097
+1935,2062.095,2.062095,George Alexander Muthoot,Ernakulam,Financial services,['Finance & Investments'],India,1798828502097,M,2.06,2027-01-02 00:05:02.097
+1935,2062.095,2.062095,George Jacob Muthoot,Trivandrum,Financial services,['Finance & Investments'],India,1798828502097,M,2.06,2027-01-02 00:05:02.097
+1935,2062.095,2.062095,George Thomas Muthoot,Kottayam,Financial services,['Finance & Investments'],India,1798828502097,M,2.06,2027-01-02 00:05:02.097
+1935,2062.095,2.062095,Sara George Muthoot,Delhi,Financial services,['Finance & Investments'],India,1798828502097,F,2.06,2027-01-02 00:05:02.097
+1943,2056.031,2.056031,Azad Moopen,Dubai,Healthcare,['Healthcare'],India,1798828502097,M,2.06,2027-01-02 00:05:02.097
+1950,2047.987,2.047987,Mrudula Parekh,Mumbai,Adhesives,['Manufacturing'],India,1798828502097,F,2.05,2027-01-02 00:05:02.097
+1967,2031.843,2.0318430000000003,Ramesh Jaisinghani,Mumbai,Cables and wires,['Manufacturing'],India,1798828502097,M,2.03,2027-01-02 00:05:02.097
+1968,2030.84,2.03084,Ajay Jaisinghani,Mumbai,Wires and cables,['Manufacturing'],India,1798828502097,M,2.03,2027-01-02 00:05:02.097
+1976,2024.379,2.0243789999999997,G. Rajendran,Chennai,Jewellery,['Fashion & Retail'],India,1798828502097,M,2.02,2027-01-02 00:05:02.097
+1977,2022.54,2.02254,Arvind Lal,Delhi,Medical diagnostics,['Healthcare'],India,1798828502097,M,2.02,2027-01-02 00:05:02.097
+1998,2007.545,2.007545,K. Dinesh,Bangalore,Software services,['Technology'],India,1798828502097,M,2.01,2027-01-02 00:05:02.097
+2007,2003.111,2.003111,Hemendra Kothari,Mumbai,Financial services,['Finance & Investments'],India,1798828502097,M,2.0,2027-01-02 00:05:02.097
+2025,1995.538,1.995538,P.V. Krishna Reddy,Hyderabad,Infrastructure,['Construction & Engineering'],India,1798828502097,M,2.0,2027-01-02 00:05:02.097
+2060,1959.219,1.959219,Vivek Chand Burman,Delhi,Consumer goods,['Food & Beverage'],India,1798828502097,M,1.96,2027-01-02 00:05:02.097
+2064,1958.612,1.958612,Bhadresh Shah,Ahmedabad,Engineering,['Manufacturing'],India,1798828502097,M,1.96,2027-01-02 00:05:02.097
+2081,1934.661,1.934661,Shamsheer Vayalil,Abu Dhabi,Healthcare,['Healthcare'],India,1798828502097,M,1.93,2027-01-02 00:05:02.097
+2090,1924.872,1.9248720000000001,Chirayu Amin,Baroda,Pharmaceuticals,['Healthcare'],India,1798828502097,M,1.92,2027-01-02 00:05:02.097
+2094,1921.121,1.921121,P.P. Reddy,Hyderabad,Infrastructure,['Construction & Engineering'],India,1798828502097,M,1.92,2027-01-02 00:05:02.097
+2104,1909.197,1.9091969999999998,Habil Khorakiwala,Mumbai,pharmaceuticals,['Healthcare'],India,1798828502097,M,1.91,2027-01-02 00:05:02.097
+2119,1878.164,1.878164,Pawan Munjal,Delhi,Motorcycles,['Automotive'],India,1798828502097,M,1.88,2027-01-02 00:05:02.097
+2140,1862.141,1.862141,Girdhari Lal Bawri,Mumbai,Pharmaceuticals,['Healthcare'],India,1798828502097,M,1.86,2027-01-02 00:05:02.097
+2143,1857.714,1.8577139999999999,R.G. Chandramogan,Chennai,Dairy,['Food & Beverage'],India,1798828502097,M,1.86,2027-01-02 00:05:02.097
+2167,1836.801,1.836801,Rafique Malik,Mumbai,Footwear,['Fashion & Retail'],India,1798828502097,M,1.84,2027-01-02 00:05:02.097
+2171,1831.851,1.8318510000000001,Premchand Godha,Mumbai,Pharmaceuticals,['Healthcare'],India,1798828502097,M,1.83,2027-01-02 00:05:02.097
+2199,1808.79,1.80879,Chaitanya Desai,Mumbai,Electric cables,['Manufacturing'],India,1798828502097,M,1.81,2027-01-02 00:05:02.097
+2199,1808.79,1.80879,Kushal Desai,Mumbai,Electrical cables,['Manufacturing'],India,1798828502097,M,1.81,2027-01-02 00:05:02.097
+2202,1807.48,1.80748,Banwari Lal Bawri,Mumbai,Pharmaceuticals,['Healthcare'],India,1798828502097,M,1.81,2027-01-02 00:05:02.097
+2213,1800.562,1.800562,Suman Munjal,Delhi,Motorcycles,['Automotive'],India,1798828502097,M,1.8,2027-01-02 00:05:02.097
+2227,1793.242,1.793242,Renu Munjal,Delhi,Motorcycles,['Automotive'],India,1798828502097,F,1.79,2027-01-02 00:05:02.097
+2240,1782.931,1.782931,Jitendra Virwani,Bangalore,Real estate,['Real Estate'],India,1798828502097,M,1.78,2027-01-02 00:05:02.097
+2289,1744.447,1.7444469999999999,Sandeep Engineer,Ahmedabad,Plastic pipes,['Manufacturing'],India,1798828502097,M,1.74,2027-01-02 00:05:02.097
+2310,1723.464,1.7234639999999999,Ronnie Screwvala,Mumbai,"edtech, entertainment",['Media & Entertainment'],India,1798828502097,M,1.72,2027-01-02 00:05:02.097
+2316,1716.6,1.7166,Madhusudan Agarwal,New Dehli,Indian sweets and snacks,['Food & Beverage'],India,1798828502097,M,1.72,2027-01-02 00:05:02.097
+2327,1706.851,1.7068510000000001,Naresh Jain,Mumbai,Auto components,['Automotive'],India,1798828502097,M,1.71,2027-01-02 00:05:02.097
+2343,1698.551,1.698551,Sachin Agarwal,Lucknow,Metal castings,['Manufacturing'],India,1798828502097,M,1.7,2027-01-02 00:05:02.097
+2346,1697.772,1.6977719999999998,Girdhari Jaisinghani,Mumbai,Cables & wires,['Manufacturing'],India,1798828502097,M,1.7,2027-01-02 00:05:02.097
+2348,1696.102,1.696102,Kapil Bhatia,Delhi,Aviation,['Service'],India,1798828502097,M,1.7,2027-01-02 00:05:02.097
+2354,1692.604,1.692604,Vijay Shekhar Sharma,Delhi,financial technology,['Service'],India,1798828502097,M,1.69,2027-01-02 00:05:02.097
+2392,1662.521,1.662521,Rahul Dhoot,Aurangabad,Auto components,['Automotive'],India,1798828502097,M,1.66,2027-01-02 00:05:02.097
+2394,1660.103,1.660103,Shyam Bhartia,Delhi,"Pharmaceuticals, food",['Healthcare'],India,1798828502097,M,1.66,2027-01-02 00:05:02.097
+2399,1653.746,1.6537460000000002,Hari Bhartia,Delhi,Diversified,['Diversified'],India,1798828502097,M,1.65,2027-01-02 00:05:02.097
+2419,1627.92,1.62792,Aloke Lohia,Bangkok,Petrochemicals,['Manufacturing'],India,1798828502097,M,1.63,2027-01-02 00:05:02.097
+2421,1626.813,1.626813,Alakh Pandey,Noida,Edtech,['Technology'],India,1798828502097,M,1.63,2027-01-02 00:05:02.097
+2421,1626.813,1.626813,Prateek Boob,Noida,Edtech,['Technology'],India,1798828502097,M,1.63,2027-01-02 00:05:02.097
+2424,1623.527,1.623527,Irfan Razack,Bangalore,Real estate,['Real Estate'],India,1798828502097,M,1.62,2027-01-02 00:05:02.097
+2425,1623.509,1.623509,Noaman Razack,Bangalore,Real estate,['Real Estate'],India,1798828502097,M,1.62,2027-01-02 00:05:02.097
+2425,1623.509,1.623509,Rezwan Razack,Bangalore,Real estate,['Real Estate'],India,1798828502097,M,1.62,2027-01-02 00:05:02.097
+2468,1579.943,1.5799429999999999,Sanjay Agarwal,Jaipur,Banking,['Finance & Investments'],India,1798828502097,M,1.58,2027-01-02 00:05:02.097
+2472,1579.041,1.579041,G.V. Prasad,Hyderabad,Pharmaceuticals,['Healthcare'],India,1798828502097,M,1.58,2027-01-02 00:05:02.097
+2487,1573.718,1.5737180000000002,Satish Reddy,Hyderabad,Pharmaceuticals,['Healthcare'],India,1798828502097,M,1.57,2027-01-02 00:05:02.097
+2520,1549.436,1.5494359999999998,S.D. Shibulal,Bangalore,Software services,['Technology'],India,1798828502097,M,1.55,2027-01-02 00:05:02.097
+2533,1542.889,1.542889,Sujit Bhayani,Vadodara,Specialty chemicals,['Healthcare'],India,1798828502097,M,1.54,2027-01-02 00:05:02.097
+2550,1524.851,1.5248510000000002,Sekar Vembu,Chennai,Business software,['Technology'],India,1798828502097,M,1.52,2027-01-02 00:05:02.097
+2555,1520.79,1.5207899999999999,Ravi S.,Coimbatore,Automotive components,['Automotive'],India,1798828502097,M,1.52,2027-01-02 00:05:02.097
+2578,1503.597,1.503597,Naresh Trehan,Delhi,Hospitals,['Healthcare'],India,1798828502097,M,1.5,2027-01-02 00:05:02.097
+2583,1500.0,1.5,Prasanna Sankar,Singapore,software,['Technology'],India,1798828502097,M,1.5,2027-01-02 00:05:02.097
+2597,1495.229,1.4952290000000001,Onkar Kanwar,Delhi,Tires,['Automotive'],India,1798828502097,M,1.5,2027-01-02 00:05:02.097
+2605,1488.906,1.4889059999999998,Lalit Keshre,Mumbai,Financial Services,['Finance & Investments'],India,1798828502097,M,1.49,2027-01-02 00:05:02.097
+2618,1476.702,1.476702,Surjit Kumar Gupta,Delhi,Electrical equipment,['Manufacturing'],India,1798828502097,M,1.48,2027-01-02 00:05:02.097
+2643,1454.568,1.454568,Ravi Modi,Kolkata,Readymade garments,['Fashion & Retail'],India,1798828502097,M,1.45,2027-01-02 00:05:02.097
+2647,1452.129,1.452129,Rajeev Gulati,Delhi,Food,['Food & Beverage'],India,1798828502097,M,1.45,2027-01-02 00:05:02.097
+2651,1448.254,1.448254,Ranga Raju Kanumuri,Hyderabad,Pharma,['Healthcare'],India,1798828502097,M,1.45,2027-01-02 00:05:02.097
+2652,1443.823,1.443823,Paritosh Garg,Ludhiana,Manufacturing,['Manufacturing'],India,1798828502097,M,1.44,2027-01-02 00:05:02.097
+2658,1439.136,1.439136,Anand Burman,Delhi,Consumer goods,['Food & Beverage'],India,1798828502097,M,1.44,2027-01-02 00:05:02.097
+2675,1427.491,1.427491,Vidit Aatrey,Bangalore,E-commerce,['Fashion & Retail'],India,1798828502097,M,1.43,2027-01-02 00:05:02.097
+2687,1418.239,1.418239,Kiran Kumar Jain,Chennai,Gold jewelry retailing,['Fashion & Retail'],India,1798828502097,M,1.42,2027-01-02 00:05:02.097
+2698,1410.098,1.4100979999999999,Binny Bansal,Singapore,Flipkart,['Technology'],India,1798828502097,M,1.41,2027-01-02 00:05:02.097
+2710,1403.812,1.4038119999999998,D.V. Manjunatha,Bangalore,Solar panels,['Energy'],India,1798828502097,M,1.4,2027-01-02 00:05:02.097
+2720,1398.133,1.398133,Nanu Gupta,Mumbai,Retail,['Fashion & Retail'],India,1798828502097,M,1.4,2027-01-02 00:05:02.097
+2733,1391.229,1.391229,Rajesh Sharma,Mumbai,Finance,['Finance & Investments'],India,1798828502097,M,1.39,2027-01-02 00:05:02.097
+2741,1385.465,1.385465,Saroj Rani Gupta,Delhi,Steel tubes,['Manufacturing'],India,1798828502097,F,1.39,2027-01-02 00:05:02.097
+2772,1360.755,1.3607550000000002,Subbamma Jasti,Hyderabad,Pharmaceuticals,['Healthcare'],India,1798828502097,F,1.36,2027-01-02 00:05:02.097
+2780,1356.498,1.356498,Anil Gupta,New Delhi,Cables,['Manufacturing'],India,1798828502097,M,1.36,2027-01-02 00:05:02.097
+2804,1332.449,1.332449,Bhikhabai Virani,Rajkot,Snacks,['Food & Beverage'],India,1798828502097,M,1.33,2027-01-02 00:05:02.097
+2842,1315.428,1.315428,Dhruv Sawhney,Dubai,"Engineering, sugar",['Construction & Engineering'],India,1798828502097,M,1.32,2027-01-02 00:05:02.097
+2857,1304.454,1.304454,Mofatraj Munot,Mumbai,Real estate,['Real Estate'],India,1798828502097,M,1.3,2027-01-02 00:05:02.097
+2860,1301.108,1.301108,Aluru Jagadish Prasad,Hyderabad,Batteries,['Manufacturing'],India,1798828502097,M,1.3,2027-01-02 00:05:02.097
+2932,1251.337,1.251337,Krishna Kumar Bangur,Kolkata,Graphite electrodes,['Manufacturing'],India,1798828502097,M,1.25,2027-01-02 00:05:02.097
+2937,1249.547,1.249547,Bhaskara Rao Bollineni,Hyderabad,Healthcare,['Healthcare'],India,1798828502097,M,1.25,2027-01-02 00:05:02.097
+2944,1243.348,1.243348,Peyush Bansal,Faridabad,Retail,['Fashion & Retail'],India,1798828502097,M,1.24,2027-01-02 00:05:02.097
+2964,1227.498,1.227498,Mustafa Hamied,Mumbai,Pharmaceuticals,['Healthcare'],India,1798828502097,M,1.23,2027-01-02 00:05:02.097
+2992,1209.153,1.209153,Kirtikumar Mehta,Ahmedabad,Pharma,['Healthcare'],India,1798828502097,,1.21,2027-01-02 00:05:02.097
+3010,1197.138,1.1971379999999998,Vinod Saraf,Mumbai,Chemicals,['Manufacturing'],India,1798828502097,M,1.2,2027-01-02 00:05:02.097
+3016,1192.637,1.192637,Parakramsinh Jadeja,Rajkot,Manufacturing,['Manufacturing'],India,1798828502097,M,1.19,2027-01-02 00:05:02.097
+3023,1184.522,1.1845219999999999,Sanjeev Shah,Mumbai,Foods ,['Food & Beverage'],India,1798828502097,M,1.18,2027-01-02 00:05:02.097
+3056,1162.676,1.1626759999999998,Deepak Mehta,Vadodara,Chemicals,['Manufacturing'],India,1798828502097,M,1.16,2027-01-02 00:05:02.097
+3057,1162.652,1.162652,Sachin Bansal,Bangalore,Flipkart,['Fashion & Retail'],India,1798828502097,M,1.16,2027-01-02 00:05:02.097
+3078,1142.628,1.142628,C.C. Paarthipan,Chennai,pharmaceuticals,['Healthcare'],India,1798828502097,M,1.14,2027-01-02 00:05:02.097
+3088,1130.888,1.130888,Vijay Agarwal,Faridabad,Construction equipment,['Automotive'],India,1798828502097,M,1.13,2027-01-02 00:05:02.097
+3090,1129.334,1.129334,Suresh Krishna,Chennai,Auto parts,['Automotive'],India,1798828502097,M,1.13,2027-01-02 00:05:02.097
+3105,1119.533,1.119533,Kuldip Rathee,New Delhi,Auto ancillaries,['Automotive'],India,1798828502097,M,1.12,2027-01-02 00:05:02.097
+3125,1110.368,1.110368,Chandubhai Virani,Rajkot,Snacks,['Food & Beverage'],India,1798828502098,M,1.11,2027-01-02 00:05:02.098
+3125,1110.368,1.110368,Kanjibhai Virani,Rajkot,Snacks,['Food & Beverage'],India,1798828502098,M,1.11,2027-01-02 00:05:02.098
+3134,1105.632,1.1056320000000002,Kalpana Parekh,Mumbai,Adhesives,['Manufacturing'],India,1798828502098,F,1.11,2027-01-02 00:05:02.098
+3165,1086.221,1.086221,Viren Doshi,Mumbai,Solar modules,['Energy'],India,1798828502098,M,1.09,2027-01-02 00:05:02.098
+3230,1047.828,1.047828,Kochouseph Chittilappilly,Kochi,Electrical appliances,['Manufacturing'],India,1798828502098,M,1.05,2027-01-02 00:05:02.098
+3233,1045.29,1.04529,Rakesh Chopdar,,Aerospace engineering,['Manufacturing'],India,1798828502098,,1.05,2027-01-02 00:05:02.098
+3254,1031.325,1.031325,Harshil Mathur,Bangalore,Fintech,['Finance & Investments'],India,1798828502098,M,1.03,2027-01-02 00:05:02.098
+3254,1031.325,1.031325,Shashank Kumar,Bangalore,Fintech,['Finance & Investments'],India,1798828502098,M,1.03,2027-01-02 00:05:02.098
+3279,1020.002,1.0200019999999999,Salil Singhal,Delhi,Agrochemicals,['Manufacturing'],India,1798828502098,M,1.02,2027-01-02 00:05:02.098
